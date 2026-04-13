@@ -1,0 +1,550 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/tmp/build-new-maize-app-1776090108796/.npmrc
+5 silly config load:file:/usr/local/etc/npmrc
+6 verbose title npm install
+7 verbose argv "install"
+8 verbose logfile logs-max:10 dir:/tmp/build-new-maize-app-1776090108796/.npm-cache/_logs/2026-04-13T14_26_24_731Z-
+9 verbose logfile /tmp/build-new-maize-app-1776090108796/.npm-cache/_logs/2026-04-13T14_26_24_731Z-debug-0.log
+10 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest next@14.2.5
+14 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/npm 266ms
+16 http fetch GET 200 https://registry.npmjs.org/next 814ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/next set size:undefined disposed:false
+18 silly fetch manifest @opentelemetry/api@^1.1.0
+19 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 101ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+22 silly fetch manifest @playwright/test@^1.41.2
+23 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 350ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:undefined disposed:false
+26 silly fetch manifest react@18.3.1
+27 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/react 311ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+30 silly fetch manifest react-dom@18.3.1
+31 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/react-dom 307ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+34 silly fetch manifest sass@^1.3.0
+35 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/sass 57ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/sass set size:undefined disposed:false
+38 silly fetch manifest @types/node@20.14.10
+39 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 216ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+42 silly fetch manifest @types/react@18.3.3
+43 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@types%2freact 160ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+46 silly fetch manifest @types/react-dom@18.3.0
+47 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 85ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:undefined disposed:false
+50 silly fetch manifest typescript@5.5.3
+51 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/typescript 750ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+54 silly placeDep ROOT @types/node@20.14.10 OK for: maiz-app@0.1.0 want: 20.14.10
+55 silly placeDep ROOT @types/react@18.3.3 OK for: maiz-app@0.1.0 want: 18.3.3
+56 silly placeDep ROOT @types/react-dom@18.3.0 OK for: maiz-app@0.1.0 want: 18.3.0
+57 silly placeDep ROOT next@14.2.5 OK for: maiz-app@0.1.0 want: 14.2.5
+58 silly placeDep ROOT react@18.3.1 OK for: next@14.2.5 want: ^18.2.0
+59 silly placeDep ROOT react-dom@18.3.1 OK for: next@14.2.5 want: ^18.2.0
+60 silly placeDep ROOT typescript@5.5.3 OK for: maiz-app@0.1.0 want: 5.5.3
+61 silly fetch manifest undici-types@~5.26.4
+62 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+63 silly fetch manifest csstype@^3.0.2
+64 silly packumentCache full:https://registry.npmjs.org/csstype cache-miss
+65 silly fetch manifest @types/prop-types@*
+66 silly packumentCache full:https://registry.npmjs.org/@types%2fprop-types cache-miss
+67 silly fetch manifest busboy@1.6.0
+68 silly packumentCache full:https://registry.npmjs.org/busboy cache-miss
+69 silly fetch manifest postcss@8.4.31
+70 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+71 silly fetch manifest @next/env@14.2.5
+72 silly packumentCache full:https://registry.npmjs.org/@next%2fenv cache-miss
+73 silly fetch manifest styled-jsx@5.1.1
+74 silly packumentCache full:https://registry.npmjs.org/styled-jsx cache-miss
+75 http fetch GET 200 https://registry.npmjs.org/undici-types 78ms (cache miss)
+76 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+77 silly fetch manifest graceful-fs@^4.2.11
+78 silly packumentCache full:https://registry.npmjs.org/graceful-fs cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/csstype 86ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/csstype set size:undefined disposed:false
+81 silly fetch manifest @swc/helpers@0.5.5
+82 silly packumentCache full:https://registry.npmjs.org/@swc%2fhelpers cache-miss
+83 http fetch GET 200 https://registry.npmjs.org/busboy 151ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/busboy set size:undefined disposed:false
+85 silly fetch manifest caniuse-lite@^1.0.30001579
+86 silly packumentCache full:https://registry.npmjs.org/caniuse-lite cache-miss
+87 http fetch GET 200 https://registry.npmjs.org/graceful-fs 72ms (cache miss)
+88 silly packumentCache full:https://registry.npmjs.org/graceful-fs set size:undefined disposed:false
+89 silly fetch manifest @next/swc-darwin-x64@14.2.5
+90 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+91 http fetch GET 200 https://registry.npmjs.org/styled-jsx 164ms (cache miss)
+92 silly packumentCache full:https://registry.npmjs.org/styled-jsx set size:undefined disposed:false
+93 silly fetch manifest @next/swc-darwin-arm64@14.2.5
+94 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+95 http fetch GET 200 https://registry.npmjs.org/@types%2fprop-types 192ms (cache miss)
+96 silly packumentCache full:https://registry.npmjs.org/@types%2fprop-types set size:undefined disposed:false
+97 silly fetch manifest @next/swc-linux-x64-gnu@14.2.5
+98 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/postcss 225ms (cache miss)
+100 silly packumentCache full:https://registry.npmjs.org/postcss set size:undefined disposed:false
+101 silly fetch manifest @next/swc-linux-x64-musl@14.2.5
+102 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/@swc%2fhelpers 154ms (cache miss)
+104 silly packumentCache full:https://registry.npmjs.org/@swc%2fhelpers set size:undefined disposed:false
+105 silly fetch manifest @next/swc-win32-x64-msvc@14.2.5
+106 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/caniuse-lite 290ms (cache miss)
+108 silly packumentCache full:https://registry.npmjs.org/caniuse-lite set size:undefined disposed:false
+109 silly fetch manifest @next/swc-linux-arm64-gnu@14.2.5
+110 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 538ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:undefined disposed:false
+113 silly fetch manifest @next/swc-win32-ia32-msvc@14.2.5
+114 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 572ms (cache miss)
+116 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:undefined disposed:false
+117 silly fetch manifest @next/swc-linux-arm64-musl@14.2.5
+118 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+119 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 640ms (cache miss)
+120 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:undefined disposed:false
+121 silly fetch manifest @next/swc-win32-arm64-msvc@14.2.5
+122 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/@next%2fenv 893ms (cache miss)
+124 silly packumentCache full:https://registry.npmjs.org/@next%2fenv set size:undefined disposed:false
+125 silly fetch manifest scheduler@^0.23.2
+126 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+127 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 831ms (cache miss)
+128 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:undefined disposed:false
+129 silly fetch manifest loose-envify@^1.1.0
+130 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+131 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 856ms (cache miss)
+132 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc set size:undefined disposed:false
+133 silly fetch manifest loose-envify@^1.1.0
+134 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+135 http fetch GET 200 https://registry.npmjs.org/loose-envify 63ms (cache miss)
+136 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:undefined disposed:false
+137 http fetch GET 200 https://registry.npmjs.org/loose-envify 129ms (cache miss)
+138 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:undefined disposed:false
+139 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 823ms (cache miss)
+140 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:undefined disposed:false
+141 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc 629ms (cache miss)
+142 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc set size:undefined disposed:false
+143 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 582ms (cache miss)
+144 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:undefined disposed:false
+145 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 715ms (cache miss)
+146 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:undefined disposed:false
+147 http fetch GET 200 https://registry.npmjs.org/scheduler 626ms (cache miss)
+148 silly packumentCache full:https://registry.npmjs.org/scheduler set size:undefined disposed:false
+149 silly placeDep ROOT undici-types@5.26.5 OK for: @types/node@20.14.10 want: ~5.26.4
+150 silly placeDep ROOT @types/prop-types@15.7.15 OK for: @types/react@18.3.3 want: *
+151 silly placeDep ROOT csstype@3.2.3 OK for: @types/react@18.3.3 want: ^3.0.2
+152 silly fetch manifest react@^18.2.0
+153 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+154 http fetch GET 200 https://registry.npmjs.org/react 33ms (cache hit)
+155 silly packumentCache full:https://registry.npmjs.org/react set size:6598084 disposed:false
+156 silly placeDep ROOT @next/env@14.2.5 OK for: next@14.2.5 want: 14.2.5
+157 silly placeDep ROOT @next/swc-darwin-arm64@14.2.5 OK for: next@14.2.5 want: 14.2.5
+158 silly placeDep ROOT @next/swc-darwin-x64@14.2.5 OK for: next@14.2.5 want: 14.2.5
+159 silly placeDep ROOT @next/swc-linux-arm64-gnu@14.2.5 OK for: next@14.2.5 want: 14.2.5
+160 silly placeDep ROOT @next/swc-linux-arm64-musl@14.2.5 OK for: next@14.2.5 want: 14.2.5
+161 silly placeDep ROOT @next/swc-linux-x64-gnu@14.2.5 OK for: next@14.2.5 want: 14.2.5
+162 silly placeDep ROOT @next/swc-linux-x64-musl@14.2.5 OK for: next@14.2.5 want: 14.2.5
+163 silly placeDep ROOT @next/swc-win32-arm64-msvc@14.2.5 OK for: next@14.2.5 want: 14.2.5
+164 silly placeDep ROOT @next/swc-win32-ia32-msvc@14.2.5 OK for: next@14.2.5 want: 14.2.5
+165 silly placeDep ROOT @next/swc-win32-x64-msvc@14.2.5 OK for: next@14.2.5 want: 14.2.5
+166 silly placeDep ROOT @swc/helpers@0.5.5 OK for: next@14.2.5 want: 0.5.5
+167 silly placeDep ROOT busboy@1.6.0 OK for: next@14.2.5 want: 1.6.0
+168 silly placeDep ROOT caniuse-lite@1.0.30001787 OK for: next@14.2.5 want: ^1.0.30001579
+169 silly placeDep ROOT graceful-fs@4.2.11 OK for: next@14.2.5 want: ^4.2.11
+170 silly placeDep ROOT postcss@8.4.31 OK for: next@14.2.5 want: 8.4.31
+171 silly placeDep ROOT styled-jsx@5.1.1 OK for: next@14.2.5 want: 5.1.1
+172 silly fetch manifest tslib@^2.4.0
+173 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+174 silly fetch manifest @swc/counter@^0.1.3
+175 silly packumentCache full:https://registry.npmjs.org/@swc%2fcounter cache-miss
+176 silly fetch manifest streamsearch@^1.1.0
+177 silly packumentCache full:https://registry.npmjs.org/streamsearch cache-miss
+178 silly fetch manifest nanoid@^3.3.6
+179 silly packumentCache full:https://registry.npmjs.org/nanoid cache-miss
+180 silly fetch manifest picocolors@^1.0.0
+181 silly packumentCache full:https://registry.npmjs.org/picocolors cache-miss
+182 silly fetch manifest source-map-js@^1.0.2
+183 silly packumentCache full:https://registry.npmjs.org/source-map-js cache-miss
+184 silly fetch manifest client-only@0.0.1
+185 silly packumentCache full:https://registry.npmjs.org/client-only cache-miss
+186 http fetch GET 200 https://registry.npmjs.org/client-only 66ms (cache miss)
+187 silly packumentCache full:https://registry.npmjs.org/client-only set size:undefined disposed:false
+188 http fetch GET 200 https://registry.npmjs.org/streamsearch 72ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/streamsearch set size:undefined disposed:false
+190 http fetch GET 200 https://registry.npmjs.org/picocolors 72ms (cache miss)
+191 silly packumentCache full:https://registry.npmjs.org/picocolors set size:undefined disposed:false
+192 http fetch GET 200 https://registry.npmjs.org/tslib 90ms (cache miss)
+193 silly packumentCache full:https://registry.npmjs.org/tslib set size:undefined disposed:false
+194 http fetch GET 200 https://registry.npmjs.org/source-map-js 87ms (cache miss)
+195 silly packumentCache full:https://registry.npmjs.org/source-map-js set size:undefined disposed:false
+196 http fetch GET 200 https://registry.npmjs.org/@swc%2fcounter 95ms (cache miss)
+197 silly packumentCache full:https://registry.npmjs.org/@swc%2fcounter set size:undefined disposed:false
+198 http fetch GET 200 https://registry.npmjs.org/nanoid 94ms (cache miss)
+199 silly packumentCache full:https://registry.npmjs.org/nanoid set size:undefined disposed:false
+200 silly placeDep ROOT @swc/counter@0.1.3 OK for: @swc/helpers@0.5.5 want: ^0.1.3
+201 silly placeDep ROOT tslib@2.8.1 OK for: @swc/helpers@0.5.5 want: ^2.4.0
+202 silly placeDep ROOT streamsearch@1.1.0 OK for: busboy@1.6.0 want: ^1.1.0
+203 silly placeDep ROOT nanoid@3.3.11 OK for: postcss@8.4.31 want: ^3.3.6
+204 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.4.31 want: ^1.0.0
+205 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.4.31 want: ^1.0.2
+206 silly placeDep ROOT loose-envify@1.4.0 OK for: react@18.3.1 want: ^1.1.0
+207 silly fetch manifest js-tokens@^3.0.0 || ^4.0.0
+208 silly packumentCache full:https://registry.npmjs.org/js-tokens cache-miss
+209 http fetch GET 200 https://registry.npmjs.org/js-tokens 44ms (cache miss)
+210 silly packumentCache full:https://registry.npmjs.org/js-tokens set size:undefined disposed:false
+211 silly placeDep ROOT js-tokens@4.0.0 OK for: loose-envify@1.4.0 want: ^3.0.0 || ^4.0.0
+212 silly placeDep ROOT scheduler@0.23.2 OK for: react-dom@18.3.1 want: ^0.23.2
+213 silly placeDep ROOT client-only@0.0.1 OK for: styled-jsx@5.1.1 want: 0.0.1
+214 silly reify moves {}
+215 silly audit bulk request {
+215 silly audit   '@types/node': [ '20.14.10' ],
+215 silly audit   '@types/react': [ '18.3.3' ],
+215 silly audit   '@types/react-dom': [ '18.3.0' ],
+215 silly audit   next: [ '14.2.5' ],
+215 silly audit   react: [ '18.3.1' ],
+215 silly audit   'react-dom': [ '18.3.1' ],
+215 silly audit   typescript: [ '5.5.3' ],
+215 silly audit   'undici-types': [ '5.26.5' ],
+215 silly audit   '@types/prop-types': [ '15.7.15' ],
+215 silly audit   csstype: [ '3.2.3' ],
+215 silly audit   '@next/env': [ '14.2.5' ],
+215 silly audit   '@next/swc-darwin-arm64': [ '14.2.5' ],
+215 silly audit   '@next/swc-darwin-x64': [ '14.2.5' ],
+215 silly audit   '@next/swc-linux-arm64-gnu': [ '14.2.5' ],
+215 silly audit   '@next/swc-linux-arm64-musl': [ '14.2.5' ],
+215 silly audit   '@next/swc-linux-x64-gnu': [ '14.2.5' ],
+215 silly audit   '@next/swc-linux-x64-musl': [ '14.2.5' ],
+215 silly audit   '@next/swc-win32-arm64-msvc': [ '14.2.5' ],
+215 silly audit   '@next/swc-win32-ia32-msvc': [ '14.2.5' ],
+215 silly audit   '@next/swc-win32-x64-msvc': [ '14.2.5' ],
+215 silly audit   '@swc/helpers': [ '0.5.5' ],
+215 silly audit   busboy: [ '1.6.0' ],
+215 silly audit   'caniuse-lite': [ '1.0.30001787' ],
+215 silly audit   'graceful-fs': [ '4.2.11' ],
+215 silly audit   postcss: [ '8.4.31' ],
+215 silly audit   'styled-jsx': [ '5.1.1' ],
+215 silly audit   '@swc/counter': [ '0.1.3' ],
+215 silly audit   tslib: [ '2.8.1' ],
+215 silly audit   streamsearch: [ '1.1.0' ],
+215 silly audit   nanoid: [ '3.3.11' ],
+215 silly audit   picocolors: [ '1.1.1' ],
+215 silly audit   'source-map-js': [ '1.2.1' ],
+215 silly audit   'loose-envify': [ '1.4.0' ],
+215 silly audit   'js-tokens': [ '4.0.0' ],
+215 silly audit   scheduler: [ '0.23.2' ],
+215 silly audit   'client-only': [ '0.0.1' ]
+215 silly audit }
+216 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-win32-x64-msvc
+217 silly reify mark deleted [
+217 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-win32-x64-msvc'
+217 silly reify ]
+218 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-win32-ia32-msvc
+219 silly reify mark deleted [
+219 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-win32-ia32-msvc'
+219 silly reify ]
+220 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-win32-arm64-msvc
+221 silly reify mark deleted [
+221 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-win32-arm64-msvc'
+221 silly reify ]
+222 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-linux-x64-musl
+223 silly reify mark deleted [
+223 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-linux-x64-musl'
+223 silly reify ]
+224 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-linux-arm64-musl
+225 silly reify mark deleted [
+225 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-linux-arm64-musl'
+225 silly reify ]
+226 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-linux-arm64-gnu
+227 silly reify mark deleted [
+227 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-linux-arm64-gnu'
+227 silly reify ]
+228 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-darwin-x64
+229 silly reify mark deleted [
+229 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-darwin-x64'
+229 silly reify ]
+230 verbose reify failed optional dependency /tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-darwin-arm64
+231 silly reify mark deleted [
+231 silly reify   '/tmp/build-new-maize-app-1776090108796/node_modules/@next/swc-darwin-arm64'
+231 silly reify ]
+232 silly tarball no local data for client-only@https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz. Extracting by manifest.
+233 silly tarball no local data for js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz. Extracting by manifest.
+234 silly tarball no local data for scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz. Extracting by manifest.
+235 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+236 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+237 silly tarball no local data for loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz. Extracting by manifest.
+238 silly tarball no local data for streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz. Extracting by manifest.
+239 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz. Extracting by manifest.
+240 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+241 silly tarball no local data for @swc/counter@https://registry.npmjs.org/@swc/counter/-/counter-0.1.3.tgz. Extracting by manifest.
+242 silly tarball no local data for styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz. Extracting by manifest.
+243 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz. Extracting by manifest.
+244 silly tarball no local data for busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz. Extracting by manifest.
+245 silly tarball no local data for caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001787.tgz. Extracting by manifest.
+246 silly tarball no local data for @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.5.tgz. Extracting by manifest.
+247 silly tarball no local data for @next/swc-linux-x64-gnu@https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-14.2.5.tgz. Extracting by manifest.
+248 silly tarball no local data for csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+249 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-14.2.5.tgz. Extracting by manifest.
+250 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz. Extracting by manifest.
+251 silly tarball no local data for @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz. Extracting by manifest.
+252 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.5.3.tgz. Extracting by manifest.
+253 silly tarball no local data for react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz. Extracting by manifest.
+254 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-18.3.1.tgz. Extracting by manifest.
+255 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-14.2.5.tgz. Extracting by manifest.
+256 silly tarball no local data for graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz. Extracting by manifest.
+257 silly tarball no local data for @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.0.tgz. Extracting by manifest.
+258 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.3.tgz. Extracting by manifest.
+259 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-20.14.10.tgz. Extracting by manifest.
+260 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 278ms
+261 silly audit report {
+261 silly audit report   next: [
+261 silly audit report     {
+261 silly audit report       id: 1099638,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-gp8f-8m3g-qvj9',
+261 silly audit report       title: 'Next.js Cache Poisoning',
+261 silly audit report       severity: 'high',
+261 silly audit report       vulnerable_versions: '>=14.0.0 <14.2.10',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1100421,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-g77x-44xx-532m',
+261 silly audit report       title: 'Denial of Service condition in Next.js image optimization',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=10.0.0 <14.2.7',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1101438,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-7m27-7ghc-44w9',
+261 silly audit report       title: 'Next.js Allows a Denial of Service (DoS) with Server Actions',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=14.0.0 <14.2.21',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1105461,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-3h52-269p-cp9r',
+261 silly audit report       title: 'Information exposure in Next.js dev server due to lack of origin verification',
+261 silly audit report       severity: 'low',
+261 silly audit report       vulnerable_versions: '>=13.0 <14.2.30',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1111391,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-mwv6-3258-q52c',
+261 silly audit report       title: 'Next Vulnerable to Denial of Service with Server Components',
+261 silly audit report       severity: 'high',
+261 silly audit report       vulnerable_versions: '>=13.3.0 <14.2.34',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1107226,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-g5qg-72qw-gw5v',
+261 silly audit report       title: 'Next.js Affected by Cache Key Confusion for Image Optimization API Routes',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1107420,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-7gfc-8cq8-jh5f',
+261 silly audit report       title: 'Next.js authorization bypass vulnerability',
+261 silly audit report       severity: 'high',
+261 silly audit report       vulnerable_versions: '>=9.5.5 <14.2.15',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1107512,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-4342-x723-ch2f',
+261 silly audit report       title: 'Next.js Improper Middleware Redirect Handling Leads to SSRF',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.32',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1107513,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-xv57-4mr9-wg8v',
+261 silly audit report       title: 'Next.js Content Injection Vulnerability for Image Optimization',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1112182,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-5j59-xgg2-r9c4',
+261 silly audit report       title: 'Next has a Denial of Service with Server Components - Incomplete Fix Follow-Up',
+261 silly audit report       severity: 'high',
+261 silly audit report       vulnerable_versions: '>=13.3.1-canary.0 <14.2.35',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1108291,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-qpjv-v59x-3qc4',
+261 silly audit report       title: 'Next.js Race Condition to Cache Poisoning',
+261 silly audit report       severity: 'low',
+261 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.24',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1112593,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+261 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1112653,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+261 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+261 silly audit report       severity: 'high',
+261 silly audit report       vulnerable_versions: '>=13.0.0 <15.0.8',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1113689,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-f82v-jwr5-mffw',
+261 silly audit report       title: 'Authorization Bypass in Next.js Middleware',
+261 silly audit report       severity: 'critical',
+261 silly audit report       vulnerable_versions: '>=14.0.0 <14.2.25',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1114897,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+261 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1114940,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+261 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+261 silly audit report       severity: 'moderate',
+261 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.14',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     },
+261 silly audit report     {
+261 silly audit report       id: 1116376,
+261 silly audit report       url: 'https://github.com/advisories/GHSA-q4gf-8mx6-v5v3',
+261 silly audit report       title: 'Next.js has a Denial of Service with Server Components',
+261 silly audit report       severity: 'high',
+261 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.15',
+261 silly audit report       cwe: [Array],
+261 silly audit report       cvss: [Object]
+261 silly audit report     }
+261 silly audit report   ]
+261 silly audit report }
+262 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+263 http fetch GET 200 https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz 538ms (cache miss)
+264 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 569ms (cache miss)
+265 http fetch GET 200 https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 593ms (cache miss)
+266 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-14.2.5.tgz 596ms (cache miss)
+267 http fetch GET 200 https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz 624ms (cache miss)
+268 http fetch GET 200 https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 605ms (cache miss)
+269 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 609ms (cache miss)
+270 http fetch GET 200 https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.0.tgz 615ms (cache miss)
+271 http fetch GET 200 https://registry.npmjs.org/@swc/counter/-/counter-0.1.3.tgz 656ms (cache miss)
+272 http fetch GET 200 https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz 686ms (cache miss)
+273 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 702ms (cache miss)
+274 http fetch GET 200 https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 714ms (cache miss)
+275 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 772ms (cache miss)
+276 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 812ms (cache miss)
+277 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-5.26.5.tgz 808ms (cache miss)
+278 http fetch GET 200 https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 901ms (cache miss)
+279 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-18.3.3.tgz 923ms (cache miss)
+280 http fetch GET 200 https://registry.npmjs.org/react/-/react-18.3.1.tgz 938ms (cache miss)
+281 http fetch GET 200 https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 954ms (cache miss)
+282 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz 1017ms (cache miss)
+283 http fetch GET 200 https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz 1061ms (cache miss)
+284 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-20.14.10.tgz 1211ms (cache miss)
+285 http fetch GET 200 https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz 1384ms (cache miss)
+286 http fetch GET 200 https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.5.tgz 1810ms (cache miss)
+287 http fetch GET 200 https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001787.tgz 2209ms (cache miss)
+288 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-5.5.3.tgz 2520ms (cache miss)
+289 http fetch GET 200 https://registry.npmjs.org/next 2347ms (cache miss)
+290 silly packumentCache corgi:https://registry.npmjs.org/next set size:undefined disposed:false
+291 http fetch GET 200 https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-14.2.5.tgz 11163ms (cache miss)
+292 http fetch GET 200 https://registry.npmjs.org/next/-/next-14.2.5.tgz 15068ms (cache miss)
+293 warn deprecated next@14.2.5: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details.
+294 silly ADD node_modules/client-only
+295 silly ADD node_modules/scheduler
+296 silly ADD node_modules/js-tokens
+297 silly ADD node_modules/loose-envify
+298 silly ADD node_modules/source-map-js
+299 silly ADD node_modules/picocolors
+300 silly ADD node_modules/nanoid
+301 silly ADD node_modules/streamsearch
+302 silly ADD node_modules/tslib
+303 silly ADD node_modules/@swc/counter
+304 silly ADD node_modules/styled-jsx
+305 silly ADD node_modules/postcss
+306 silly ADD node_modules/graceful-fs
+307 silly ADD node_modules/caniuse-lite
+308 silly ADD node_modules/busboy
+309 silly ADD node_modules/@swc/helpers
+310 silly ADD
+311 silly ADD
+312 silly ADD
+313 silly ADD
+314 silly ADD node_modules/@next/swc-linux-x64-gnu
+315 silly ADD
+316 silly ADD
+317 silly ADD
+318 silly ADD
+319 silly ADD node_modules/@next/env
+320 silly ADD node_modules/csstype
+321 silly ADD node_modules/@types/prop-types
+322 silly ADD node_modules/undici-types
+323 silly ADD node_modules/typescript
+324 silly ADD node_modules/react-dom
+325 silly ADD node_modules/react
+326 silly ADD node_modules/next
+327 silly ADD node_modules/@types/react-dom
+328 silly ADD node_modules/@types/react
+329 silly ADD node_modules/@types/node
+330 verbose cwd /tmp/build-new-maize-app-1776090108796
+331 verbose os Linux 6.12.68-92.122.amzn2023.x86_64
+332 verbose node v20.20.2
+333 verbose npm  v10.8.2
+334 notice
+334 notice New major version of npm available! 10.8.2 -> 11.12.1
+334 notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+334 notice To update run: npm install -g npm@11.12.1
+334 notice  { force: true, [Symbol(proc-log.meta)]: true }
+335 verbose exit 0
+336 info ok

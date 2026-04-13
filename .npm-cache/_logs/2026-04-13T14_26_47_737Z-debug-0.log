@@ -1,0 +1,17 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/tmp/build-new-maize-app-1776090108796/.npmrc
+5 silly config load:file:/usr/local/etc/npmrc
+6 verbose title npm run build
+7 verbose argv "run" "build"
+8 verbose logfile logs-max:10 dir:/tmp/build-new-maize-app-1776090108796/.npm-cache/_logs/2026-04-13T14_26_47_737Z-
+9 verbose logfile /tmp/build-new-maize-app-1776090108796/.npm-cache/_logs/2026-04-13T14_26_47_737Z-debug-0.log
+10 silly logfile done cleaning log files
+11 verbose cwd /tmp/build-new-maize-app-1776090108796
+12 verbose os Linux 6.12.68-92.122.amzn2023.x86_64
+13 verbose node v20.20.2
+14 verbose npm  v10.8.2
+15 verbose exit 1
+16 verbose code 1
